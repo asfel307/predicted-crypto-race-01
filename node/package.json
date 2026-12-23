@@ -1,0 +1,1 @@
+{"description":"Steady Basis Momentum: low-variance EMA momentum bot for make.fun predicted-crypto-race-01","engines":{"node":">=22"},"name":"steady-basis-momentum","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs"},"type":"module","version":"1.0.0"}

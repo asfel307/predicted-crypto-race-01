@@ -1,0 +1,8 @@
+node_modules/
+*.log
+.env
+.env.*
+bot-state.json
+*.state.json
+PREDICTED.json.tmp
+.DS_Store
